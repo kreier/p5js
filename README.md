@@ -1,5 +1,7 @@
 # p5js
 
+![GitHub License](https://img.shields.io/github/license/kreier/p5js)
+
 Collection of smaller p5js.org projects
 
 ## [Mandelbrot set](mandelbrot)
